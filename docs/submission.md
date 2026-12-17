@@ -7,11 +7,29 @@
 - Discovery: /.well-known/oauth-authorization-server, /.well-known/openid-configuration, /.well-known/oauth-protected-resource
 - Privacy: https://colinwork.com/privacidade (en: /en/privacy) | Help: https://colinwork.com/ajuda#assistentes
 - Support: suporte@colinwork.com
-- Short description: Your Colin CRM and boards in your assistant: plan the day, review the pipeline, log calls and visits, move cards, all as you.
-- Long description: Colin is the work platform of Brazilian sales and operations teams. Connect it and ask about your day, your deals and your cards in plain language; log a call or a visit, move a deal, comment on a card. The assistant signs in as you and sees only what you see in Colin. It asks before every change, every change is audited, and nothing is ever deleted. Your administrator turns the connector on, read-only or read and write.
+- One-liner (200 characters at most): Read and update your Colin CRM, boards and team chat as yourself: log calls, move deals and cards, post messages, share records. It makes no payments and cannot delete records.
+- Description (2,000 characters at most): the text under "Listing description" below
+
+## Listing description
+The directory reviews this field as the listing's README: it must say what the tools send, publish, delete, pay and whose access they change. Update it, the README and `plugin.json` with every Colin release that adds or changes a write tool.
+
+```
+Colin is the work platform of Brazilian sales and operations teams. Connect it to ask about your day, deals and cards in plain language, log a call or visit, move a deal or comment on a card. Claude signs in as you, sees only what you see in Colin, and can do only what your role allows.
+
+What the tools can do:
+- Read: Sales records, activities, pipelines and reports; Workspace boards and cards; chat; notifications; Finance reports and ad campaigns (both read only).
+- Create and change: accounts, contacts, deals, products, activities, notes, draft quotes, cards, checklists and lists.
+- Send: post and edit chat messages and comments in your name, seen by colleagues in your company. No tool e-mails or messages a customer directly. A change, such as moving a deal, can start automations your company set up, and those may send e-mail or WhatsApp.
+- Change access: add or remove collaborators on a record and make them editor or viewer, add or remove card members, transfer a card to another owner, invite people to a chat room, leave a room.
+- Remove: archive records and chat rooms, deactivate products, cancel meetings and tasks (a cancelled meeting leaves the connected calendar), and take off deal line items, links, tags and reactions. No tool deletes an account, contact, deal, card, comment or message.
+- Pay: nothing. No tool pays, charges or moves money.
+- Publish: nothing. No tool publishes a post, launches an ad or sends a quote.
+
+Claude is instructed to ask you before each change. Tools that overwrite, archive or remove are marked destructive, and changes to records are kept in Colin's audit log under your name. Your administrator turns the connector on, as read only or read and write.
+```
 
 ## OAuth
-- Scopes: sales.read sales.write workspace.read workspace.write records.read records.write chat.read chat.write notifications.read notifications.write; add `openid email` only for an identity claim (UserInfo at /oauth/userinfo, no id_token).
+- Scopes: sales.read sales.write workspace.read workspace.write records.read records.write chat.read chat.write notifications.read notifications.write finance.read social.read (Finance and Social are read only); add `openid email` only for an identity claim (UserInfo at /oauth/userinfo, no id_token).
 - ChatGPT redirect URI: https://chatgpt.com/connector_platform_oauth_redirect
 - Claude: dynamic client registration, no fixed redirect to enter.
 
