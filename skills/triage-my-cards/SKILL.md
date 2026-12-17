@@ -5,7 +5,7 @@ description: Go through the user's Colin Workspace cards — overdue, due soon, 
 
 # Triage my cards
 
-1. Call `my_cards` (`due` and `days: 14`; `include_watching: true` only when the user asks about cards they follow). For one card the user names, `search_cards` then `get_card` with `comments: true`.
+1. Call `my_cards` for each group: `due: "overdue"`, `due: "due_soon"` with `days: 14`, and `due: "any"` for the rest (`include_watching: true` only when the user asks about cards they follow). For one card the user names, `search_cards` then `get_card` with `comments: 10`.
 2. Group what came back:
    - **Overdue** (past the estimated deadline);
    - **Due soon**;
@@ -13,7 +13,7 @@ description: Go through the user's Colin Workspace cards — overdue, due soon, 
    Show board, list, title and deadline; nothing the tools did not return.
 3. Walk the groups with the user, a few cards at a time. For each decision:
    - finished → `complete_card` (Colin refuses it while a required field is empty: say which and ask for the value);
-   - next step → `move_card` with `list_name` or `list_id`;
+   - next step → `move_card` with the `list_id` (from `get_board`) and the `list_name` beside it;
    - new date or priority → `update_card` (`estimated_deadline`, `priority`);
    - a note for the others → `comment_on_card` with a fresh `client_id`; `mention` only people the user named.
    Send the `version` you read; when Colin says the card changed, read it again and show the user before retrying.

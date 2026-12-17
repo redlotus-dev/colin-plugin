@@ -6,7 +6,7 @@
     {
       "name": "colin",
       "source": "./",
-      "description": "Work in Colin from Claude: your day, your Sales pipeline, Workspace cards, records and chat, acting as you with your own permissions."
+      "description": "Read and update your Colin CRM, boards and team chat as yourself: log calls, move deals and cards, post messages, share records. It makes no payments and cannot delete records."
     }
   ]
 }

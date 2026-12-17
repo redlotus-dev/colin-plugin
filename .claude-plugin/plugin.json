@@ -1,7 +1,7 @@
 {
   "name": "colin",
-  "version": "1.0.0",
-  "description": "Work in Colin from Claude: your day, your Sales pipeline, Workspace cards, records and chat, acting as you with your own permissions.",
+  "version": "1.0.1",
+  "description": "Read and update your Colin CRM, boards and team chat as yourself: log calls, move deals and cards, post messages, share records. It makes no payments and cannot delete records.",
   "author": { "name": "Red Lotus Tecnologia", "url": "https://colinwork.com" },
   "homepage": "https://colinwork.com",
   "privacyPolicyUrl": "https://colinwork.com/privacidade",
