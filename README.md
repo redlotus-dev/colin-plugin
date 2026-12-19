@@ -1,6 +1,6 @@
 # Colin for Claude
 
-Colin is a platform for Brazilian companies: Colin Sales (a B2B and B2C CRM) and Colin Workspace (Kanban boards for how a team works), with chat, notifications and shared records for accounts, contacts and products. Claude can also read Colin Finance reports and Colin Social's ad campaigns.
+Colin is a platform for Brazilian companies: Colin Sales (a B2B and B2C CRM) and Colin Workspace (Kanban boards for how a team works), with chat, notifications and shared records for accounts, contacts and products. Claude can also read Colin Finance reports, and read and manage Colin Social's client brands and ad campaigns.
 
 This plugin connects Claude to your Colin instance at `https://app.colinwork.com/mcp` and adds four skills:
 
@@ -33,13 +33,13 @@ The first time Claude calls Colin, a browser opens Colin's own sign-in page. Sig
 
 ## What the server's tools can do
 
-- **Read:** Sales records, activities, pipelines and reports; Workspace boards and cards; chat; notifications; Finance reports and ad campaigns (both read only).
-- **Create and change:** accounts, contacts, deals, products, activities, notes, draft quotes, cards, checklists and lists.
-- **Send:** post and edit chat messages and comments in your name, seen by colleagues in your company. No tool e-mails or messages a customer directly. A change, such as moving a deal, can start automations your company set up, and those may send e-mail or WhatsApp.
-- **Change access:** add or remove collaborators on a record and make them editor or viewer, add or remove card members, transfer a card to another owner, invite people to a chat room, leave a room.
-- **Remove:** archive records and chat rooms, deactivate products, cancel meetings and tasks (a cancelled meeting leaves the connected calendar), and take off deal line items, links, tags and reactions. No tool deletes an account, contact, deal, card, comment or message.
-- **Pay:** nothing. No tool pays, charges or moves money.
-- **Publish:** nothing. No tool publishes a post, launches an ad or sends a quote.
+- **Read:** Sales, Workspace, chat, notifications, Finance reports (read only), client brands and ad campaigns.
+- **Create and change:** accounts, contacts, deals, products, activities, draft quotes, cards, files and documents on cards. With the permission, also setup: fields, tags, boards, pipelines, territories, web forms, automations.
+- **Send:** chat messages and comments to colleagues. Review rounds, invitations, reminders and replies are e-mailed to outside reviewers you name. An automation you turn on, or one a change sets off, may send e-mail or WhatsApp to customers.
+- **Publish:** create an ad campaign, paused, at your ad networks; send changes to campaigns already there, live ones included; pause or resume them; turn web forms on or off. First launch is done in Colin. No tool publishes social posts or sends quotes.
+- **Pay:** no tool pays or moves money. Resuming a paused campaign makes it spend again on your ad account, within the ceilings set in Colin.
+- **Change access:** record collaborators, card members and owner, chat room members, outside reviewers of a review, and client contacts who get approvals and reports. Users, roles and permissions stay in Colin.
+- **Remove:** archive records, rooms, forms, pipelines, territories and brands; cancel meetings and tasks; take off deal line items, links, tags and reactions. No tool deletes an account, contact, deal, card, comment, message or file.
 
 ## How it acts
 

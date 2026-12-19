@@ -1,7 +1,7 @@
 {
   "name": "colin",
   "version": "1.0.1",
-  "description": "Read and update your Colin CRM, boards and team chat as yourself: log calls, move deals and cards, post messages, share records. It makes no payments and cannot delete records.",
+  "description": "Work in your Colin CRM, boards, team chat and ad campaigns as yourself. Tools can e-mail reviewers you invite, change access and resume ad spend. They make no payments and delete no records.",
   "author": { "name": "Red Lotus Tecnologia", "url": "https://colinwork.com" },
   "homepage": "https://colinwork.com",
   "privacyPolicyUrl": "https://colinwork.com/privacidade",
