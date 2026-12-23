@@ -7,11 +7,29 @@
 - Discovery: /.well-known/oauth-authorization-server, /.well-known/openid-configuration, /.well-known/oauth-protected-resource
 - Privacy: https://colinwork.com/privacidade (en: /en/privacy) | Help: https://colinwork.com/ajuda#assistentes
 - Support: suporte@colinwork.com
-- Short description: Your Colin CRM and boards in your assistant: plan the day, review the pipeline, log calls and visits, move cards, all as you.
-- Long description: Colin is the work platform of Brazilian sales and operations teams. Connect it and ask about your day, your deals and your cards in plain language; log a call or a visit, move a deal, comment on a card. The assistant signs in as you and sees only what you see in Colin. It asks before every change, every change is audited, and nothing is ever deleted. Your administrator turns the connector on, read-only or read and write.
+- One-liner (200 characters at most): Work in your Colin CRM, boards, team chat and ad campaigns as yourself. Tools can e-mail reviewers you invite, change access and resume ad spend. They make no payments and delete no records.
+- Description (2,000 characters at most): the text under "Listing description" below
+
+## Listing description
+The directory reviews this field as the listing's README: it must say what the tools send, publish, delete, pay and whose access they change. Update it, the README and `plugin.json` with every Colin release that adds or changes a write tool.
+
+```
+Colin is the work platform of Brazilian sales and operations teams. Ask about your day, deals and cards, log a call, move a deal. Claude signs in as you, sees only what you see in Colin and does only what your role allows.
+
+What the tools can do:
+- Read: Sales, Workspace, chat, notifications, Finance reports (read only), client brands and ad campaigns.
+- Create and change: accounts, contacts, deals, products, activities, draft quotes, cards, files and documents on cards. With the permission, also setup: fields, tags, boards, pipelines, territories, web forms, automations.
+- Send: chat messages and comments to colleagues. Review rounds, invitations, reminders and replies are e-mailed to outside reviewers you name. An automation you turn on, or one a change sets off, may send e-mail or WhatsApp to customers.
+- Publish: create an ad campaign, paused, at your ad networks; send changes to campaigns already there, live ones included; pause or resume them; turn web forms on or off. First launch is done in Colin. No tool publishes social posts or sends quotes.
+- Pay: no tool pays or moves money. Resuming a paused campaign makes it spend again on your ad account, within the ceilings set in Colin.
+- Change access: record collaborators, card members and owner, chat room members, outside reviewers of a review, and client contacts who get approvals and reports. Users, roles and permissions stay in Colin.
+- Remove: archive records, rooms, forms, pipelines, territories and brands; cancel meetings and tasks; take off deal line items, links, tags and reactions. No tool deletes an account, contact, deal, card, comment, message or file.
+
+Claude is instructed to ask you before each change. Changes to records are kept in Colin's audit log under your name. Your administrator turns the connector on, as read only or read and write.
+```
 
 ## OAuth
-- Scopes: sales.read sales.write workspace.read workspace.write records.read records.write chat.read chat.write notifications.read notifications.write; add `openid email` only for an identity claim (UserInfo at /oauth/userinfo, no id_token).
+- Scopes: sales.read sales.write workspace.read workspace.write records.read records.write chat.read chat.write notifications.read notifications.write finance.read social.read social.write (Finance is read only); add `openid email` only for an identity claim (UserInfo at /oauth/userinfo, no id_token).
 - ChatGPT redirect URI: https://chatgpt.com/connector_platform_oauth_redirect
 - Claude: dynamic client registration, no fixed redirect to enter.
 

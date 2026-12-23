@@ -1,7 +1,7 @@
 {
   "name": "colin",
-  "version": "1.0.0",
-  "description": "Work in Colin from Claude: your day, your Sales pipeline, Workspace cards, records and chat, acting as you with your own permissions.",
+  "version": "1.0.1",
+  "description": "Work in your Colin CRM, boards, team chat and ad campaigns as yourself. Tools can e-mail reviewers you invite, change access and resume ad spend. They make no payments and delete no records.",
   "author": { "name": "Red Lotus Tecnologia", "url": "https://colinwork.com" },
   "homepage": "https://colinwork.com",
   "privacyPolicyUrl": "https://colinwork.com/privacidade",
