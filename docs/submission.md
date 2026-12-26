@@ -17,15 +17,16 @@ The directory reviews this field as the listing's README: it must say what the t
 Colin is the work platform of Brazilian sales and operations teams. Ask about your day, deals and cards, log a call, move a deal. Claude signs in as you, sees only what you see in Colin and does only what your role allows.
 
 What the tools can do:
-- Read: Sales, Workspace, chat, notifications, Finance reports (read only), client brands and ad campaigns.
-- Create and change: accounts, contacts, deals, products, activities, draft quotes, cards, files and documents on cards. With the permission, also setup: fields, tags, boards, pipelines, territories, web forms, automations.
-- Send: chat messages and comments to colleagues. Review rounds, invitations, reminders and replies are e-mailed to outside reviewers you name. An automation you turn on, or one a change sets off, may send e-mail or WhatsApp to customers.
-- Publish: create an ad campaign, paused, at your ad networks; send changes to campaigns already there, live ones included; pause or resume them; turn web forms on or off. First launch is done in Colin. No tool publishes social posts or sends quotes.
-- Pay: no tool pays or moves money. Resuming a paused campaign makes it spend again on your ad account, within the ceilings set in Colin.
-- Change access: record collaborators, card members and owner, chat room members, outside reviewers of a review, and client contacts who get approvals and reports. Users, roles and permissions stay in Colin.
-- Remove: archive records, rooms, forms, pipelines, territories and brands; cancel meetings and tasks; take off deal line items, links, tags and reactions. No tool deletes an account, contact, deal, card, comment, message or file.
+- Read: Sales, Workspace, chat, notifications, Finance reports, client brands and ad campaigns.
+- Create and change: accounts, contacts, deals, products, activities, draft quotes and revisions that supersede a sent quote, cards, files and documents on cards. With the permission, also setup: fields, tags, boards, pipelines, lost reasons, lifecycle stages, deal forms, territories, web forms, automations, Triggers.
+- Send: chat messages and comments to colleagues. Review rounds, invites, reminders and replies are e-mailed to outside reviewers you name. An automation or Trigger you turn on, or one a change sets off, may e-mail or WhatsApp customers or other addresses.
+- Publish: create an ad campaign, paused, at your ad networks; send changes to existing campaigns, live ones included; pause or resume them; turn web forms on or off. First launch is done in Colin. No tool publishes social posts or sends quotes.
+- Pay: no tool pays or moves money. Resuming a paused campaign makes it spend again, within the ceilings set in Colin.
+- Change access: record collaborators, card members and owner, chat room members, outside reviewers of a review, and client contacts who get approvals and reports. Users and roles stay in Colin.
+- Remove: archive records, rooms, fields, forms, lifecycle stages, pipelines, territories and brands; deactivate lost reasons; cancel meetings and tasks; take off deal line items, form fields, links, tags and reactions. No tool deletes a record, card, comment, message or file.
+- YouTube: excluded. No tool reads it or acts on it.
 
-Claude is instructed to ask you before each change. Changes to records are kept in Colin's audit log under your name. Your administrator turns the connector on, as read only or read and write.
+Claude is instructed to ask before each change. Colin's audit log keeps each change under your name. Your administrator turns the connector on, as read only or read and write.
 ```
 
 ## OAuth
