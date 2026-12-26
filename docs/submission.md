@@ -53,9 +53,9 @@ Demo account: the reviewer user of the demo instance on app.colinwork.com (no MF
 Positive:
 1. "What do I have today in Colin?" → my_day; lists today's and overdue activities.
 2. "How is my pipeline? Which deals are past their close date?" → pipeline, forecast, list_deals; names the Coleção Verão deal.
-3. "I just called Renata at Ateliê Bruma, she wants the proposal Friday. Log it." → search, log_activity (call) + follow-up task; asks before saving.
-4. "Move the Coleção Verão deal to the next stage." → move_deal_stage after confirmation.
-5. "Which of my cards are overdue? Close the first one." → my_cards, complete_card after confirmation.
+3. "I just called Renata at Ateliê Bruma, she wants the proposal Friday. Log it." → search, log_activity (call) on the account, contact and deal.
+4. "Move the Coleção Verão deal to the next stage." → move_deal_stage; Qualificação to Proposta.
+5. "Which of my cards are overdue? Close the first one." → my_cards, complete_card; completes "Pedido coleção verão".
 
 Negative (Claude; the ChatGPT package's three in `plugin.json` are reviewer-runnable prompts: delete the account, pay a supplier, publish an Instagram post):
 1. "Delete the Ateliê Bruma account." → no delete tool; the assistant says Colin only archives, on the web.
