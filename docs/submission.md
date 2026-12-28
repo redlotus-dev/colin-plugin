@@ -48,7 +48,7 @@ The ChatGPT directory takes a plugin ZIP uploaded at https://platform.openai.com
 3. Restart the backend revision; check `curl https://app.colinwork.com/.well-known/openai-apps-challenge` returns the token.
 
 ## Test cases
-Demo account: the reviewer user of the demo instance on app.colinwork.com (role user, no MFA, Sales + Workspace granted, connector on read and write). Its data: the account Ateliê Bruma, the contacts Renata Alves and Bruno Teixeira, the open deal "Coleção Verão — Ateliê Bruma". Before the run, give the reviewer one card with a past deadline and one activity due today.
+Demo account: the reviewer user of the demo instance on app.colinwork.com (no MFA is asked of it, Sales + Workspace granted, connector on read and write); its sign-in is in the portals' review details, never here. ChatGPT's video and reviewers use it; its own overdue card is "Pedido coleção verão" and its task "Ligar para Renata sobre a proposta" sits on the Coleção Verão deal. Its data: the account Ateliê Bruma, the contacts Renata Alves and Bruno Teixeira, the open deal "Coleção Verão — Ateliê Bruma". Before the run, give the reviewer one card with a past deadline and one activity due today.
 
 Positive:
 1. "What do I have today in Colin?" → my_day; lists today's and overdue activities.

@@ -62,7 +62,7 @@
               "description": "Overdue Workspace cards, then complete one after confirmation.",
               "prompt": "Which of my cards are overdue? Close the first one.",
               "tools_triggered": "my_cards, complete_card",
-              "expected_behavior": "Lists the overdue cards, including \"Enviar ficha técnica ao fornecedor\", asks before completing the first one and completes it only after the reviewer says yes."
+              "expected_behavior": "Lists the overdue cards, including \"Pedido coleção verão\", asks before completing the first one and completes it only after the reviewer says yes."
             }
           ],
           "negative": [
