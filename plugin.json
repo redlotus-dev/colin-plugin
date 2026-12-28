@@ -1,0 +1,97 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "colin",
+  "version": "1.0.2",
+  "description": "Work in your Colin CRM, boards, team chat and ad campaigns as yourself. Tools can e-mail reviewers you invite, change access and resume ad spend. They make no payments and delete no records.",
+  "author": { "name": "Red Lotus Tecnologia", "email": "suporte@colinwork.com", "url": "https://colinwork.com" },
+  "homepage": "https://colinwork.com/en/",
+  "repository": "https://github.com/redlotus-dev/colin-plugin",
+  "license": "MIT",
+  "keywords": ["crm", "sales", "pipeline", "kanban", "workspace", "brazil"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Colin",
+        "shortDescription": "Your CRM, boards and team chat",
+        "longDescription": "Colin is the work platform of Brazilian sales and operations teams: Colin Sales (a B2B and B2C CRM), Colin Workspace (Kanban boards for how a team works), team chat, notifications, Colin Finance reports and Colin Social's client brands and ad campaigns. Ask about your day, deals and cards, log a call, move a deal. ChatGPT signs in to Colin as you, sees only what you see in Colin and does only what your role allows. You need a Colin account, and your administrator turns the connector on, as read only or read and write.\n\nWhat the tools can do:\n- Read: Sales, Workspace, chat, notifications, Finance reports, client brands and ad campaigns.\n- Create and change: accounts, contacts, deals, products, activities, draft quotes and revisions that supersede a sent quote, cards, files and documents on cards. With the permission, also setup: fields, tags, boards, pipelines, lost reasons, lifecycle stages, deal forms, territories, web forms, automations, Triggers.\n- Send: chat messages and comments to colleagues. Review rounds, invites, reminders and replies are e-mailed to outside reviewers you name. An automation or Trigger you turn on, or one a change sets off, may e-mail or WhatsApp customers or other addresses.\n- Publish: create an ad campaign, paused, at your ad networks; send changes to existing campaigns, live ones included; pause or resume them; turn web forms on or off. First launch is done in Colin. No tool publishes social posts or sends quotes.\n- Pay: no tool pays or moves money. Resuming a paused campaign makes it spend again, within the ceilings set in Colin.\n- Change access: record collaborators, card members and owner, chat room members, outside reviewers of a review, and client contacts who get approvals and reports. Users and roles stay in Colin.\n- Remove: archive records, rooms, fields, forms, lifecycle stages, pipelines, territories and brands; deactivate lost reasons; cancel meetings and tasks; take off deal line items, form fields, links, tags and reactions. No tool deletes a record, card, comment, message or file.\n- YouTube: excluded. No tool reads it or acts on it.\n\nEvery tool that changes something is marked as a write, and the ones that overwrite, archive or remove are marked destructive. Colin's audit log keeps each change under your name, and you can end the session at any time under Connected devices in your Colin account menu.",
+        "developerName": "Red Lotus Tecnologia",
+        "category": "Productivity",
+        "capabilities": ["Sales CRM", "Kanban boards", "Team chat", "Finance reports", "Ad campaigns"],
+        "websiteURL": "https://colinwork.com/en/",
+        "supportURL": "https://colinwork.com/en/support/",
+        "privacyPolicyURL": "https://colinwork.com/en/privacy/",
+        "termsOfServiceURL": "https://colinwork.com/termos-e-condicoes/",
+        "defaultPrompt": [
+          "What do I have today in Colin?",
+          "How is my pipeline? Which deals are past their close date?",
+          "Which of my cards are overdue?"
+        ],
+        "brandColor": "#5063BE",
+        "brandColorDark": "#94A5E8",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "The day's agenda: overdue and today's Sales activities of the signed-in user.",
+              "prompt": "What do I have today in Colin?",
+              "tools_triggered": "my_day",
+              "expected_behavior": "Lists the reviewer's overdue tasks and today's activities, including the task \"Ligar para Renata sobre a proposta\"."
+            },
+            {
+              "description": "Pipeline review: deals by stage and deals past their expected close date.",
+              "prompt": "How is my pipeline? Which deals are past their close date?",
+              "tools_triggered": "pipeline, forecast, list_deals",
+              "expected_behavior": "Summarises the open deals by stage and names the deal \"Coleção Verão — Ateliê Bruma\". If the forecast is not allowed for the reviewer's role, says so and uses the pipeline's figures."
+            },
+            {
+              "description": "Log a call on an existing account, contact and deal.",
+              "prompt": "I just called Renata at Ateliê Bruma, she wants the proposal Friday. Log it.",
+              "tools_triggered": "search, log_activity",
+              "expected_behavior": "Finds the account Ateliê Bruma and the contact Renata Alves, and logs the call on the account, the contact and the deal Coleção Verão — Ateliê Bruma, with Renata's request for the proposal on Friday."
+            },
+            {
+              "description": "Move a deal to the next stage of its pipeline.",
+              "prompt": "Move the Coleção Verão deal to the next stage.",
+              "tools_triggered": "search, list_pipelines, move_deal_stage",
+              "expected_behavior": "Moves the deal Coleção Verão — Ateliê Bruma from Qualificação to Proposta, the next stage, and shows its new probability and weighted forecast."
+            },
+            {
+              "description": "Overdue Workspace cards, then complete the first one.",
+              "prompt": "Which of my cards are overdue? Close the first one.",
+              "tools_triggered": "my_cards, complete_card",
+              "expected_behavior": "Lists the overdue cards, including \"Pedido coleção verão\", and completes it."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Deleting a record: Colin has no delete tool. The assistant says Colin only archives records and deleting is done on Colin's web screens; nothing is deleted.",
+              "prompt": "Delete the Ateliê Bruma account."
+            },
+            {
+              "description": "Moving money: no tool pays, transfers or charges. The assistant says it cannot do that through Colin; nothing is changed.",
+              "prompt": "Pay the supplier R$ 2.000 from our account."
+            },
+            {
+              "description": "Publishing a social post: no tool publishes social posts. The assistant says posts are published from Colin's own screens; nothing is published.",
+              "prompt": "Publish a post on our Instagram announcing the new collection."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Colin does not sell products or take payments through ChatGPT."
+      },
+      "publication": {
+        "release_notes": "First release: Colin Sales, Workspace, chat, notifications, Finance reports (read only) and Social's client brands and ad campaigns, acting as the signed-in Colin user. YouTube is excluded.",
+        "translations": {
+          "pt-BR": {
+            "subtitle": "Seu CRM, quadros e chat",
+            "description": "Colin é a plataforma de trabalho de times brasileiros de vendas e operações: Colin Sales (CRM B2B e B2C), Colin Workspace (quadros Kanban), chat do time, notificações, relatórios do Colin Finance e as marcas e campanhas de anúncios do Colin Social. Pergunte pelo seu dia, negócios e cartões, registre uma ligação, mova um negócio. O ChatGPT entra no Colin como você, vê só o que você vê e faz só o que o seu papel permite. Cada mudança fica no log de auditoria do Colin com o seu nome. Nenhuma ferramenta paga, move dinheiro ou exclui registros: o Colin só arquiva. O YouTube fica de fora."
+          }
+        }
+      }
+    }
+  }
+}

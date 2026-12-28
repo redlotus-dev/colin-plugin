@@ -22,6 +22,8 @@ In Claude Code:
 
 In Claude (web, desktop): add Colin from the connector directory, or add the custom connector `https://app.colinwork.com/mcp`.
 
+In ChatGPT: add Colin from the plugin directory once it is listed. The same server, sign-in and tools apply; the package for OpenAI is the root `plugin.json` and `mcp.json` (see `docs/submission.md`).
+
 ## Before you start
 
 - Your company's Colin administrator turns the assistant connector on, under **Admin → Assistant connector**, as Read only or Read and write.
